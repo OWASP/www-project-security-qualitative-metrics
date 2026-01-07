@@ -17,7 +17,7 @@ pitch: The OWASP Security Qualitative Metrics is the most detailed list of metri
 
 # References
 
-Sönmez, Ferda Özdemir. "Security Qualitative Metrics for Open Web Application Security Project Compliance." Procedia Computer Science 151 (2019): 998-1003.
+Sönmez, Ferda Özdemir. "Security Qualitative Metrics for Open Worldwide Application Security Project Compliance." Procedia Computer Science 151 (2019): 998-1003.
 
 ## Web Links
 <https://www.researchgate.net/publication/331168151_Security_Qualitative_Metrics_for_Open_Web_Application_Security_Project_Compliance>
